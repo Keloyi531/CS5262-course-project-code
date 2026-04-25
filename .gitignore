@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+*.pth
+
+# Data / outputs
+data/
+dataset/
+PSD_Train/
+PSD_val/
+PSD_Test/
+outputs/
+results/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+
+# Large files
+*.zip
+*.rar
+*.7z
+*.npy
+*.npz
