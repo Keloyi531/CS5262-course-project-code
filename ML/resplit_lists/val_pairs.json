@@ -1,0 +1,612 @@
+[
+  {
+    "name": "filtered-0351.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0351.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0351.png"
+  },
+  {
+    "name": "Val_0120.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0120.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0120.JPG"
+  },
+  {
+    "name": "Test (42).jpg",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (42).jpg",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (42).jpg"
+  },
+  {
+    "name": "Val_0056.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0056.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0056.png"
+  },
+  {
+    "name": "filtered-0303.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0303.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0303.png"
+  },
+  {
+    "name": "filtered-0375.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0375.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0375.png"
+  },
+  {
+    "name": "Val_0300.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0300.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0300.png"
+  },
+  {
+    "name": "Val_0254.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0254.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0254.png"
+  },
+  {
+    "name": "Val_034.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_034.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_034.JPG"
+  },
+  {
+    "name": "filtered-0096.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0096.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0096.png"
+  },
+  {
+    "name": "filtered-0016.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0016.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0016.png"
+  },
+  {
+    "name": "Val_0295.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0295.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0295.JPG"
+  },
+  {
+    "name": "Val_0151.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0151.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0151.JPG"
+  },
+  {
+    "name": "Val_0205.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0205.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0205.JPG"
+  },
+  {
+    "name": "Test (8).JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (8).JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (8).JPG"
+  },
+  {
+    "name": "Val_0402.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0402.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0402.png"
+  },
+  {
+    "name": "Test (7).JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (7).JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (7).JPG"
+  },
+  {
+    "name": "Val_0304.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0304.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0304.JPG"
+  },
+  {
+    "name": "Val_0398.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0398.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0398.png"
+  },
+  {
+    "name": "Val_0281.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0281.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0281.JPG"
+  },
+  {
+    "name": "Val_0093.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0093.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0093.png"
+  },
+  {
+    "name": "filtered-0078.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0078.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0078.png"
+  },
+  {
+    "name": "Val_0337.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0337.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0337.png"
+  },
+  {
+    "name": "Val_0313.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0313.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0313.JPG"
+  },
+  {
+    "name": "Test (18).JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (18).JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (18).JPG"
+  },
+  {
+    "name": "Val_0105.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0105.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0105.png"
+  },
+  {
+    "name": "Val_063.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_063.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_063.JPG"
+  },
+  {
+    "name": "filtered-0320.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0320.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0320.png"
+  },
+  {
+    "name": "Val_070.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_070.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_070.JPG"
+  },
+  {
+    "name": "filtered-0276.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0276.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0276.png"
+  },
+  {
+    "name": "Val_0099.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0099.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0099.png"
+  },
+  {
+    "name": "Val_0149.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0149.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0149.png"
+  },
+  {
+    "name": "filtered-0327.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0327.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0327.png"
+  },
+  {
+    "name": "filtered-0329.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0329.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0329.png"
+  },
+  {
+    "name": "filtered-0387.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0387.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0387.png"
+  },
+  {
+    "name": "filtered-0112.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0112.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0112.png"
+  },
+  {
+    "name": "Val_0411.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0411.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0411.png"
+  },
+  {
+    "name": "Val_0277.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0277.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0277.png"
+  },
+  {
+    "name": "filtered-0554.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0554.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0554.png"
+  },
+  {
+    "name": "Val_0242.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0242.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0242.JPG"
+  },
+  {
+    "name": "Val_0052.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0052.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0052.png"
+  },
+  {
+    "name": "filtered-0063.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0063.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0063.png"
+  },
+  {
+    "name": "filtered-0101.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0101.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0101.png"
+  },
+  {
+    "name": "Val_0202.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0202.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0202.JPG"
+  },
+  {
+    "name": "Val_0393.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0393.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0393.png"
+  },
+  {
+    "name": "Val_0206.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0206.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0206.JPG"
+  },
+  {
+    "name": "Test (28).JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (28).JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (28).JPG"
+  },
+  {
+    "name": "filtered-0111.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0111.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0111.png"
+  },
+  {
+    "name": "Val_0347.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0347.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0347.png"
+  },
+  {
+    "name": "Val_0288.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0288.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0288.JPG"
+  },
+  {
+    "name": "Val_030.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_030.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_030.JPG"
+  },
+  {
+    "name": "Val_0232.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0232.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0232.png"
+  },
+  {
+    "name": "Val_0307.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0307.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0307.JPG"
+  },
+  {
+    "name": "Test (24).JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (24).JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (24).JPG"
+  },
+  {
+    "name": "filtered-0326.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0326.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0326.png"
+  },
+  {
+    "name": "Val_0029.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0029.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0029.png"
+  },
+  {
+    "name": "Val_0284.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0284.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0284.JPG"
+  },
+  {
+    "name": "Val_0418.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0418.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0418.png"
+  },
+  {
+    "name": "Val_0124.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0124.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0124.png"
+  },
+  {
+    "name": "Val_0358.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0358.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0358.png"
+  },
+  {
+    "name": "filtered-0403.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0403.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0403.png"
+  },
+  {
+    "name": "Val_0078.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0078.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0078.png"
+  },
+  {
+    "name": "Val_0381.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0381.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0381.png"
+  },
+  {
+    "name": "Val_0159.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0159.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0159.png"
+  },
+  {
+    "name": "Val_0116.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0116.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0116.JPG"
+  },
+  {
+    "name": "Val_0429.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0429.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0429.png"
+  },
+  {
+    "name": "Val_0209.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0209.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0209.png"
+  },
+  {
+    "name": "filtered-0065.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0065.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0065.png"
+  },
+  {
+    "name": "filtered-0263.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0263.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0263.png"
+  },
+  {
+    "name": "Val_0103.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0103.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0103.JPG"
+  },
+  {
+    "name": "filtered-0121.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0121.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0121.png"
+  },
+  {
+    "name": "filtered-0278.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0278.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0278.png"
+  },
+  {
+    "name": "filtered-0015.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0015.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0015.png"
+  },
+  {
+    "name": "Test (37).JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (37).JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (37).JPG"
+  },
+  {
+    "name": "Val_0104.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0104.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0104.png"
+  },
+  {
+    "name": "filtered-0044.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0044.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0044.png"
+  },
+  {
+    "name": "Val_0217.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0217.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0217.JPG"
+  },
+  {
+    "name": "filtered-0256.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0256.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0256.png"
+  },
+  {
+    "name": "Val_01.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_01.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_01.JPG"
+  },
+  {
+    "name": "Val_0129.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0129.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0129.png"
+  },
+  {
+    "name": "filtered-0380.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0380.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0380.png"
+  },
+  {
+    "name": "Val_0327.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0327.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0327.JPG"
+  },
+  {
+    "name": "Val_0314.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0314.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0314.JPG"
+  },
+  {
+    "name": "Val_0251.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0251.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0251.JPG"
+  },
+  {
+    "name": "Val_059.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_059.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_059.JPG"
+  },
+  {
+    "name": "Val_0191.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0191.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0191.png"
+  },
+  {
+    "name": "Val_0051.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0051.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0051.png"
+  },
+  {
+    "name": "Val_0073.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0073.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0073.png"
+  },
+  {
+    "name": "Val_03.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_03.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_03.JPG"
+  },
+  {
+    "name": "Val_064.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_064.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_064.JPG"
+  },
+  {
+    "name": "filtered-0545.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0545.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0545.png"
+  },
+  {
+    "name": "Val_0362.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0362.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0362.png"
+  },
+  {
+    "name": "filtered-0395.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0395.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0395.png"
+  },
+  {
+    "name": "filtered-0390.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0390.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0390.png"
+  },
+  {
+    "name": "filtered-0266.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0266.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0266.png"
+  },
+  {
+    "name": "Val_0382.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0382.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0382.png"
+  },
+  {
+    "name": "filtered-0308.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0308.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0308.png"
+  },
+  {
+    "name": "Test (16).JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (16).JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (16).JPG"
+  },
+  {
+    "name": "Val_0121.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0121.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0121.JPG"
+  },
+  {
+    "name": "filtered-0119.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0119.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0119.png"
+  },
+  {
+    "name": "Val_0119.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0119.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0119.JPG"
+  },
+  {
+    "name": "Val_0187.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0187.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0187.png"
+  },
+  {
+    "name": "Val_0241.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0241.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0241.JPG"
+  },
+  {
+    "name": "filtered-0362.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0362.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0362.png"
+  },
+  {
+    "name": "filtered-0040.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0040.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0040.png"
+  },
+  {
+    "name": "Val_0387.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0387.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0387.png"
+  },
+  {
+    "name": "Val_0203.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0203.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0203.JPG"
+  },
+  {
+    "name": "filtered-0002.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0002.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0002.png"
+  },
+  {
+    "name": "filtered-0463.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0463.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0463.png"
+  },
+  {
+    "name": "Val_0251.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0251.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0251.png"
+  },
+  {
+    "name": "Val_050.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_050.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_050.JPG"
+  },
+  {
+    "name": "Test (4).JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_specular\\Test (4).JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Test\\PSD_Test_diffuse\\Test (4).JPG"
+  },
+  {
+    "name": "Val_0469.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0469.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0469.png"
+  },
+  {
+    "name": "Val_0179.JPG",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0179.JPG",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0179.JPG"
+  },
+  {
+    "name": "filtered-0350.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0350.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0350.png"
+  },
+  {
+    "name": "Val_0421.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0421.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0421.png"
+  },
+  {
+    "name": "Val_0005.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0005.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0005.png"
+  },
+  {
+    "name": "Val_0409.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0409.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0409.png"
+  },
+  {
+    "name": "Val_0144.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0144.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0144.png"
+  },
+  {
+    "name": "filtered-0007.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0007.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0007.png"
+  },
+  {
+    "name": "Val_0329.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_specular\\Val_0329.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_val\\PSD_val_diffuse\\Val_0329.png"
+  },
+  {
+    "name": "filtered-0456.png",
+    "spec_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_specular\\filtered-0456.png",
+    "diff_path": "C:\\CondaCode\\specular_highlight\\raw_dataset\\PSD_Dataset\\PSD_Train\\PSD_Train_diffuse\\filtered-0456.png"
+  }
+]
